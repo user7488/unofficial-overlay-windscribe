@@ -1,0 +1,15 @@
+BDEPEND=app-arch/zstd sys-libs/libcap virtual/pkgconfig
+DEFINED_PHASES=install postinst postrm unpack
+DEPEND=acct-group/windscribe acct-user/windscribe sys-libs/libcap net-firewall/nftables net-dns/c-ares media-libs/freetype x11-themes/hicolor-icon-theme sys-apps/systemd >=sys-libs/glibc-2.28 dev-libs/glib sys-libs/zlib sys-apps/dbus media-libs/libglvnd media-libs/fontconfig x11-libs/libX11 x11-libs/libxkbcommon x11-libs/libxcb sys-apps/net-tools x11-libs/xcb-util-wm x11-libs/xcb-util-image x11-libs/xcb-util-keysyms x11-libs/xcb-util-renderutil app-admin/sudo sys-apps/shadow
+DESCRIPTION=Windscribe GUI tool for Linux
+EAPI=8
+HOMEPAGE=https://windscribe.com/guides/linux
+INHERIT=unpacker xdg-utils systemd
+KEYWORDS=amd64
+LICENSE=GPL-2
+RDEPEND=acct-group/windscribe acct-user/windscribe sys-libs/libcap net-firewall/nftables net-dns/c-ares media-libs/freetype x11-themes/hicolor-icon-theme sys-apps/systemd >=sys-libs/glibc-2.28 dev-libs/glib sys-libs/zlib sys-apps/dbus media-libs/libglvnd media-libs/fontconfig x11-libs/libX11 x11-libs/libxkbcommon x11-libs/libxcb sys-apps/net-tools x11-libs/xcb-util-wm x11-libs/xcb-util-image x11-libs/xcb-util-keysyms x11-libs/xcb-util-renderutil app-admin/sudo sys-apps/shadow
+RESTRICT=strip
+SLOT=0
+SRC_URI=https://deploy.totallyacdn.com/desktop-apps/2.17.10/windscribe_2.17.10_amd64.pkg.tar.zst
+_eclasses_=multiprocessing	1e32df7deee68372153dca65f4a7c21f	toolchain-funcs	98d9f464d912ae6b7316fb8a3721f5db	unpacker	3b4ee72d1e2e0374fd8cd3eddfa00627	xdg-utils	42869b3c8d86a70ef3cf75165a395e09	systemd	a964c0cbe818b5729da1dbfcee5be861
+_md5_=c90cd61f9709d452c3e02716e05d28ab

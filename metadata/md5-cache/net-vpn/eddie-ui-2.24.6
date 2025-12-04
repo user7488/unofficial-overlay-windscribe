@@ -1,0 +1,18 @@
+BDEPEND=dev-lang/mono dev-util/patchelf virtual/dotnet-sdk:8.0 dev-dotnet/csharp-gentoodotnetinfo
+DEFINED_PHASES=compile configure install postinst postrm preinst prepare setup test unpack
+DEPEND=dev-lang/mono net-misc/curl net-vpn/openvpn app-admin/sudo sys-auth/polkit x11-libs/libnotify appindicator? ( dev-libs/libayatana-appindicator )
+DESCRIPTION=Eddie - VPN tunnel - UI
+EAPI=8
+HOMEPAGE=https://eddie.website
+IDEPEND=dev-util/desktop-file-utils x11-misc/shared-mime-info
+INHERIT=desktop dotnet-pkg xdg
+IUSE=appindicator debug
+KEYWORDS=amd64 ~arm64
+LICENSE=GPL-3
+PDEPEND=net-misc/stunnel net-misc/openssh
+RDEPEND=dev-lang/mono net-misc/curl net-vpn/openvpn app-admin/sudo sys-auth/polkit x11-libs/libnotify appindicator? ( dev-libs/libayatana-appindicator ) virtual/dotnet-sdk:8.0
+RESTRICT=strip
+SLOT=0
+SRC_URI=https://github.com/AirVPN/Eddie/archive/2.24.6.tar.gz -> eddie-ui-2.24.6.tar.gz https://eddie.website/changelog/?software=client&format=debian&hidden=yes -> eddie-ui-2.24.6-changelog.txt https://api.nuget.org/v3-flatcontainer/microsoft.csharp/4.7.0/microsoft.csharp.4.7.0.nupkg https://api.nuget.org/v3-flatcontainer/microsoft.dotnet.upgradeassistant.extensions.default.analyzers/0.2.222702/microsoft.dotnet.upgradeassistant.extensions.default.analyzers.0.2.222702.nupkg https://api.nuget.org/v3-flatcontainer/microsoft.netcore.app.crossgen2.linux-x64/8.0.8/microsoft.netcore.app.crossgen2.linux-x64.8.0.8.nupkg https://api.nuget.org/v3-flatcontainer/microsoft.win32.registry/5.0.0/microsoft.win32.registry.5.0.0.nupkg
+_eclasses_=desktop	3a72ffe0d8e1dd73af3a1c8c15a59fed	edo	a5e294016aa84979fcb2459749eb80b2	multiprocessing	1e32df7deee68372153dca65f4a7c21f	nuget	5b6663023b71fb1220f230ac225205ae	dotnet-pkg-base	6c5f563c6f9f99038ac0ddf7403e3b55	dotnet-pkg	149be926006315896e1a57f36db1b772	xdg-utils	42869b3c8d86a70ef3cf75165a395e09	xdg	3ef49a87c52c8b77c476351195dfe575
+_md5_=209eb2d23b5b1b249d4df4a7a5d5b05a
